@@ -67,7 +67,7 @@ sudo lvs
 
 Check whether the VG has free extents. If more storage is needed, a new PV may be added to the VG after it is safely prepared.
 
-## 7.2 Practice scenarios
+## 7.2 Question set 1
 
 1. Identify a newly attached disk without changing it.
 2. Explain the difference between a disk and a partition.
@@ -82,7 +82,7 @@ Check whether the VG has free extents. If more storage is needed, a new PV may b
 11. Extend an LV and grow its filesystem.
 12. Identify active swap and explain how it is configured.
 
-## 7.3 Knowledge-check questions
+## 7.3 Quiz - 2 
 
 1. What is a block device?
 2. What is the difference between a partition table and a filesystem?
@@ -100,7 +100,7 @@ Check whether the VG has free extents. If more storage is needed, a new PV may b
 14. Which commands show filesystem capacity and inode usage?
 15. What is swap used for?
 
-## 7.4 Suggested answers
+## 7.4 Answers for Quiz - 2
 
 1. A device that provides block-based data access.
 2. A partition table describes disk partitions; a filesystem organizes files within a storage area.
