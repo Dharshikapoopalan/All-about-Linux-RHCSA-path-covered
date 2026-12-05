@@ -1,0 +1,47 @@
+lsblk
+parted /dev/sdb
+parted -s /dev/sdb print
+parted -s /dev/sdb mkpart primary 2048s 1000MB
+lsblk
+mkfs.xfs /dev/sdb1
+mkfs.xfs
+mkfs.xfs /dev/sdb1
+lsblk
+parted -s /dev/sdb print
+mkdir /data
+ls
+ls -ld /data
+pwd
+lsblk
+mount /dev/sdb1 /data
+lsblk
+reboot
+lsblk
+df -h
+vim /etc/fstab
+blkid
+vim /etc/fstab
+lsblk
+mount -a
+lsblk
+reboot
+lsblk
+parted -s /dev/sdb mkpart primary 1000MB 2000MB
+lsblk
+parted -s /dev/sdb mkpart primary 2000MB 3000MB
+lsblk
+parted -s /dev/sdb mkpart primary 3000MB 4000MB
+lsblk
+parted -s /dev/sdb mkpart primary 4000MB 5000MB
+parted -s /dev/sdb rm 4
+lsblk
+parted -s /dev/sdb mkpart extended 3000MB 10000MB
+lsblk
+parted -s /dev/sdd print
+parted -s /dev/sdb print
+parted -s /dev/sdb mkpart logical 3000MB 4000MB
+parted -s /dev/sdb print
+parted -s /dev/sdb mkpart logical 4000MB 4500MB
+parted -s /dev/sdb print
+df -h
+history
