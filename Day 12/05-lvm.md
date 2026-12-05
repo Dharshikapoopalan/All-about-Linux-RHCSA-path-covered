@@ -12,8 +12,7 @@ LVM is commonly used for flexible allocation and expansion. It does not replace 
 - **VG – Volume Group:** a pool made from one or more PVs.
 - **LV – Logical Volume:** a virtual block device allocated from a VG.
 
-```mermaid
-flowchart TD
+```
     D1[Disk or partition A] --> PV1[PV A]
     D2[Disk or partition B] --> PV2[PV B]
     PV1 --> VG[Volume Group: vg_data]
