@@ -243,18 +243,3 @@ Complete each task and record the commands and verification output in your lab n
 - [ ] Explain the difference between `pvs`, `vgs`, `lvs`, and `df -hT`.
 - [ ] Add a troubleshooting note for one issue encountered.
 
-## Suggested repository evidence
-
-Include in your GitHub repository:
-- This README.
-- Terminal screenshots showing `pvs`, `vgs`, `lvs`, `lsblk`, and `df -hT`.
-- A short troubleshooting log (remove hostnames, public IPs, usernames, and other sensitive details).
-- A brief reflection describing what you learned and how you verified the changes.
-
-## Cleanup
-
-This lab creates filesystems and changes storage configuration. Do not remove LVs, VGs, or PVs until you are certain that no data is needed. If you want to reset the lab, first unmount the filesystems and carefully plan the reverse operations. Do not run destructive cleanup commands blindly.
-
-## Completion criteria
-
-The project is complete when both filesystems are mounted, mounts are configured persistently, the logical volume expansion is verified, and the student can explain the PV → VG → LV → filesystem → mount-point relationship.
